@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d04f10fe88d84b95ae4aeef5f1a50d1b, type: 3}
+  m_Name: MissionDialogueProfile
+  m_EditorClassIdentifier:
+  networkDiagnostics:
+  - Soy Laura, supervisora del área de soporte.
+  - Contabilidad perdió Internet. Reúne cinco evidencias antes de tocar la configuración.
+  - 'Empieza por lo físico: cableado, energía y luces del router.'
+  - Después valida la IP y prueba conectividad. Si responde por IP pero no por nombre, revisa DNS.
+  - Al reunir las evidencias, usa el terminal y sincroniza la señal para recuperar la conexión. Cuidado con los malware-bots.
+  serverRecovery:
+  - El centro de datos está en alerta térmica. Los servicios pueden caerse si no actuamos.
+  - Recoge los sensores, logs, ventilación y respaldo verificado.
+  - 'No reinicies a ciegas: comunica el cambio y sigue el protocolo de recuperación.'
+  - Los bots patrullan el pasillo. Usa Shift para correr, Q para bloquear y F para aturdirlos.
+  - Lleva las evidencias a la terminal y reproduce la secuencia de módulos que muestra la consola para recuperar los servicios.
+  incidentResponse:
+  - Detectamos un posible incidente de phishing y una cuenta con acceso anómalo.
+  - No abras los enlaces sospechosos ni compartas credenciales.
+  - Reúne las evidencias, revoca sesiones y protege el acceso con autenticación multifactor.
+  - Documenta el incidente y reporta por el canal institucional.
+  - Cuando estés listo, usa la terminal, identifica las tres señales del correo sospechoso y aísla el incidente.

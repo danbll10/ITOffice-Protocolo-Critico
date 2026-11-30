@@ -1,0 +1,11 @@
+﻿ID,Caso,Procedimiento,Resultado esperado,Resultado observado,Estado,Evidencia,Fecha
+P1,Movimiento contra muro,Caminar hacia un collider sólido,El personaje no atraviesa el muro,,PENDIENTE,,
+P2,E lejos de objetos,Presionar E fuera de triggers,No se abre ningún panel,,PENDIENTE,,
+P3,Coleccionable único,Recoger evidencia y volver a pasar por su lugar,Desaparece y suma solo una vez,,PENDIENTE,,
+P4,Diálogo completo,Pulsar E sucesivamente frente a Laura,Avanza línea a línea y se cierra,,PENDIENTE,,
+P5,Diálogos duplicados,Intentar abrir otra interacción mientras hay diálogo,No se duplican ni solapan interfaces,,PENDIENTE,,
+P6,Retroalimentación educativa,Leer ambos objetos informativos,Textos educativos claros y legibles,,PENDIENTE,,
+P7,Reinicio,Reiniciar la campaña desde el menú de fin,"Jugador, contadores e ítems vuelven al inicio",,PENDIENTE,,
+P8,Ejecución de build,Abrir el ejecutable independiente,Corre fluido sin errores observados,,PENDIENTE,,
+P9,Actualización HUD,Recoger una evidencia,Contador e inventario cambian inmediatamente,,PENDIENTE,,
+P10,Completar misión,Recoger las cinco evidencias,Aparece panel de objetivo pedagógico completado,,PENDIENTE,,

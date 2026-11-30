@@ -1,0 +1,10 @@
+IT OFFICE — MEJORAS DE CAMPAÑA
+
+- Campaña de 10 operaciones con escenarios, obstáculos, evidencias y objetivos de seguridad distintos.
+- Colisiones adicionales para muebles integrados en los fondos: plantas de oficina, bancos de servidores y consolas del centro de operaciones.
+- Diez jefes con siluetas y colores propios, proyectiles visualmente distintos y patrones de ataque específicos.
+- Segunda fase del jefe al llegar al 50% de vida: aparece un aura, cambia la barra, y los ataques y movimiento se aceleran.
+- Barra de jefe más grande, brillante y legible.
+- Música ambiental suave con AudioListener en la cámara. El proyecto declara el módulo de audio requerido.
+
+Abre la carpeta extraída desde Unity Hub con Unity 2022.3.62f3 o una versión compatible 2022.3 LTS. La primera importación puede tardar mientras Unity instala/resuelve los módulos y reconstruye sus archivos temporales.

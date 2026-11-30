@@ -1,0 +1,11 @@
+IT OFFICE - CORRECCION DE MOVIMIENTO (22-11-2026)
+
+Se corrigio PlayerController.cs:
+- Parada inmediata al soltar WASD o las flechas.
+- Se evita que la velocidad fisica acumulada desplace al personaje sin entrada.
+- Se limita el retroceso al recibir dano y se limpia al terminar.
+- Se bloquea el movimiento cuando el HUD no permite controlar al personaje.
+- Se conserva el movimiento con colisiones, sprint, disparos, audio y checkpoints de la version anterior.
+
+PRUEBA EN UNITY: abrir Assets/Scenes/OficinaScene.unity, pulsar Play, caminar, soltar las teclas, chocar contra obstaculos, recibir dano y comprobar que no haya desplazamiento autonomo.
+No se ha ejecutado Unity en este entorno: comprobar compilacion y funcionamiento en el editor antes de entregar.

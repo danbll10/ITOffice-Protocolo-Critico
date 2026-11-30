@@ -1,0 +1,17 @@
+IT OFFICE - ACTUALIZACION DE AUDIO (22 NOV 2026)
+
+Cambios:
+- 3 pistas originales WAV incorporadas en Assets/Resources/Audio.
+- Niveles 1-3: office_calm; 4-7: investigation; 8-10: critical_mission.
+- Controlador persistente que actualiza la musica al cambiar GameSession.Level.
+- No requiere internet ni archivos de musica externos.
+- Se mantiene el menu IT Office > Crear build Windows y Guardar captura del juego.
+
+PARA PROBAR EN UNITY:
+1. Abrir la carpeta del proyecto desde Unity Hub y esperar importacion.
+2. Abrir Assets/Scenes/OficinaScene.unity y presionar Play.
+3. Confirmar audio del sistema y volumen de Windows.
+4. Pasar niveles y comprobar cambio de pista entre 3/4 y 7/8.
+5. Usar IT Office > Crear build Windows, luego ejecutar el .exe.
+
+IMPORTANTE: no fue posible ejecutar Unity en este entorno. Las pistas se verificaron como archivos WAV, pero debes validar la reproduccion en el editor y en el ejecutable.

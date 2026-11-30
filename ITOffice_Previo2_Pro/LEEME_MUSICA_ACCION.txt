@@ -1,0 +1,8 @@
+IT OFFICE - MUSICA DE ACCION ORIGINAL
+Menu: menu_action.wav (128 BPM)
+Niveles 1-3: office_calm.wav (132 BPM, ahora electronica energica)
+Niveles 4-7: investigation.wav (145 BPM)
+Niveles 8-10: critical_mission.wav (160 BPM)
+Se desactiva el reproductor antiguo SmoothAmbientMusic para evitar audio duplicado.
+Efectos y checkpoints de la version anterior conservados.
+Abrir el proyecto en Unity y probar el volumen, transiciones y build antes de entregar.
